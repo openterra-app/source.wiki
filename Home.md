@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1cQW7jaoil5uJfFpuo72h7LSJbW3g3UN9/view?usp=sharing)
+_# OpenTerra is an open source project for viewing Earth data, using NASA libraries and React Native technology for cross-platform support._
